@@ -1,0 +1,33 @@
+[
+  {
+    "id": 1,
+    "title": "Understanding React",
+    "description": "Introduction to components and props",
+    "category": "React"
+  },
+  {
+    "id": 2,
+    "title": "JavaScript Basics",
+    "description": "Variables, loops and functions",
+    "category": "JavaScript"
+  },
+  {
+    "id": 3,
+    "title": "CSS Flexbox Guide",
+    "description": "Learn layout techniques",
+    "category": "CSS"
+  },
+  {
+    "id": 4,
+    "title": "Advanced React Hooks",
+    "description": "Deep dive into useState and useEffect",
+    "category": "React"
+  },
+  {
+  "id": 5,
+  "title": "Node.js Intro",
+  "description": "Backend basics",
+  "category": "Node"
+}
+
+]
